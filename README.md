@@ -15,9 +15,6 @@
 
 Just a boy
 
-- Worms  
-- RATs   
-
 That’s it.
 
 ---
@@ -28,7 +25,6 @@ That’s it.
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXRhcjZmMmI4b3lweThhdHNsbTVvcmJqc2E3aHlndTRtNG55d2Y1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5NE2L7vdWZ9V39Sjq8/giphy.gif" width="180">
 </p>
 
-- [AkiraRAT](https://github.com/AkiraDev7004/AkiraRAT)
 - [BlackHatHacker](https://github.com/AkiraDev7004/BlackHatHacker-Local-LLM)
 - [WebsitePuller](https://github.com/AkiraDev7004/WebsitePuller)
 
