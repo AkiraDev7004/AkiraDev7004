@@ -1,24 +1,24 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=AkiraDev&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=unter%20dem%20Mond&descAlignY=58&descSize=16" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=AkiraDev&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=under%20the%20moon&descAlignY=58&descSize=16" width="100%" alt="header" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3200&pause=900&color=58A6FF&center=true&width=520&height=40&lines=Windows+desktop+tooling;C%23+%2B+TypeScript+meistens;Open+source%2C+kein+Konto%2C+keine+Cloud" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3200&pause=900&color=58A6FF&center=true&width=520&height=40&lines=Windows+desktop+tooling;Mostly+C%23+and+TypeScript;Open+source%2C+no+account%2C+no+cloud" alt="typing" />
 </p>
 
-### Moin 🌙
+### Hey 🌙
 
-Ich bau Desktop-Kram für Windows und bastel an Sachen rum, die mich im Alltag nerven, bis sie laufen wie ich will. Meistens C# und TypeScript, der Rest kommt dazu wenn ich ihn brauch. Deutsch & Englisch, je nach Projekt.
+I build desktop stuff for Windows and keep hacking on the things that annoy me day to day until they work the way I want. Mostly C# and TypeScript, the rest shows up when I need it.
 
-Nicht mehr der Blackhat-Scheiß von früher. Heute: eigene Tools, sauber, offen.
+Not the blackhat stuff from before. These days it's my own tools, clean and open.
 
 <br/>
 
-### Was ich grad baue
+### What I'm building
 
 **[ScreenSplitter](https://github.com/AkiraDev7004/ScreenSplitter)** · C#
-Teilt einen großen Bildschirm (z.B. 4K-TV) in Bereiche, die Windows als echte Monitore sieht. Läuft sogar im Sperr- und Anmeldebildschirm. MIT-Lizenz, kein Konto, keine Cloud.
+Splits one big screen (like a 4K TV) into areas that Windows treats as real monitors. Works even on the lock and sign-in screen. MIT licensed, no account, no cloud.
 
 **[GoonCord](https://github.com/AkiraDev7004/GoonCord-Discord-Client-mod)** · TypeScript
-Eigener Discord-Desktop-Client auf Vesktop-Basis, Vencord ist vorinstalliert. OLED-Black, leichter als die offizielle App, Wayland-Screenshare mit Ton.
+A custom Discord desktop client based on Vesktop, with Vencord preinstalled. OLED black, lighter than the official app, Wayland screenshare with sound.
 
 <br/>
 
@@ -28,7 +28,7 @@ Eigener Discord-Desktop-Client auf Vesktop-Basis, Vencord ist vorinstalliert. OL
   <img src="https://skillicons.dev/icons?i=cs,ts,cpp,py,rust,swift,powershell,js,html,css&theme=dark" alt="skills" />
 </p>
 
-Womit ich tatsächlich am meisten Code geschrieben hab (über alle eigenen Repos):
+What I've actually written the most code in (across all my own repos):
 
 ```text
 C#          ████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   31 %
