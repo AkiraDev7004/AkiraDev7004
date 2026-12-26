@@ -1,39 +1,28 @@
-# AkiraDev
+# Hi, I'm Akira 👋
 
-<p align="center">
-  <img src="https://media.tenor.com/7Q8Q8Q8Q8Q8AAAAC/anime-moon.gif" width="280">
-</p>
-
-<p align="center">
-  <b>AkiraDev7004</b><br>
-  <i>Cybersecurity developer</i>
-</p>
+🛡️ **Cybersecurity Developer** — focused on defensive security, malware analysis & detection tooling
 
 ---
 
 ### About me
 
-Just a boy
+I build tools that help detect, analyze and defend against malware — not the other way around. Currently sharpening my skills in reverse engineering, AV/EDR concepts and secure system design.
 
-That’s it.
+### What I'm into
 
----
+- 🔬 Malware analysis & sandboxing
+- 🧠 Detection engineering / signature & heuristic research
+- 🧰 Security tooling (scanners, analyzers, hardening scripts)
+- 📚 Always learning — CTFs, writeups, and hands-on labs
 
 ### Currently working on
 
-<p align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXRhcjZmMmI4b3lweThhdHNsbTVvcmJqc2E3aHlndTRtNG55d2Y1YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5NE2L7vdWZ9V39Sjq8/giphy.gif" width="180">
-</p>
+- Building out detection/analysis tooling (AV-style scanners, static/dynamic analysis helpers)
 
-- [BlackHatHacker](https://github.com/AkiraDev7004/BlackHatHacker-Local-LLM)
-- [WebsitePuller](https://github.com/AkiraDev7004/WebsitePuller)
+### Tech
+
+`Python` `C#` `Shell` `TypeScript`
 
 ---
 
-<p align="center">
-  <img src="https://media.tenor.com/6yZ8yZ8yZ8yAAAAC/anime-moon-stars.gif" width="250">
-</p>
-
-<p align="center">
-  <sub>AkiraDev • under the moon</sub>
-</p>
+<sub>Building in the light now. 🌙</sub>
