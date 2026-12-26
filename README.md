@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>AkiraDev7004</b><br>
-  <i>Worm & RAT Developer</i>
+  <i>Cybersecurity developer</i>
 </p>
 
 ---
